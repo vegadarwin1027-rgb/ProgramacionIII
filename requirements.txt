@@ -1,0 +1,22 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14
+django-cors-headers>=4.0
+# Core dependencies
+# Keep versions compatible with Django 4.2.x
+
+# Django and REST
+Django>=4.2,<5.0
+djangorestframework>=3.14
+django-cors-headers>=4.0
+
+# SQL Server (MS SQL Server 2022): enable these when using SQL Server
+# mssql-django provides the Django backend for SQL Server
+mssql-django==1.7.2
+# pyodbc is required for native ODBC connections (pin to a modern version)
+pyodbc>=5.3
+
+# MySQL (uncomment if you switch to MySQL/MariaDB)
+# PyMySQL>=1.0
+
+# Optional / helpful tools (developer convenience)
+python-dotenv>=1.0
